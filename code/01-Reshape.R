@@ -4,6 +4,8 @@
 
 ## Tidy data
 
+## HERE ARE SOME COMMENTS FOR THIS!!!###
+
 # Values in column names 
 
 raw <- read.csv("data/pew.csv", check.names = F)
